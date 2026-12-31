@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"/absolute/path/to/hooks/context-send-guard.cjs\"",
+            "timeout": 30,
+            "statusMessage": "检查本地对话上下文"
+          }
+        ]
+      }
+    ]
+  }
+}
